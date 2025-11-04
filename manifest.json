@@ -1,0 +1,22 @@
+{
+    "name" : "Forward Network Path Finder",
+    "description" : "Small applet for using Forward Network's path finding feature",
+    "version" : "0.0.1",
+    "manifest_version" : 3,
+    "background" : {
+        "service_worker" : "background/background.js"
+    },
+    "permissions" : [
+        "storage",
+        "scripting",
+        "unlimitedStorage",
+        "https://fwd.app/*"
+    ],
+    "action" : {
+        "default_title" : "Path Finder",
+        "default_popup" : "popup/index.html"
+    },
+    "host_permissions" : [
+        "https://fwd.app/*"
+    ]
+}

@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <script src="popup.js"></script>
+        <link rel="stylesheet" href="../assets/layout.css">
+    </head>
+    <body>
+        <section>
+            <h1>FN Path Finder</h1>
+        </section>
+        <section>
+            <form>
+                <fieldset>
+                    <legend>Network</legend>
+                    <select name="network" id="network">
+                    </select>
+                </fieldset>
+                <fieldset>
+                    <legend>Source</legend>
+                    <input type="text" name="srcIP" id="srcIP">
+                </fieldset>
+                <fieldset>
+                    <legend>Destination</legend>
+                    <input type="text" name="dstIP" id="dstIP">
+                </fieldset>
+                <fieldset>
+                    <legend>Protocol/Port (Optional)</legend>
+                    <select name="protocol" id="protocol">
+                            <option value="6">TCP</option>
+                            <option value="17">UDP</option>
+                            <option value="1">ICMP</option>
+                    </select>
+                    <input type="text" name="port" id="port">
+                </fieldset>
+                <fieldset>
+                    <button type="submit" id="query">Query</button>
+                    <button type="button" id="settings">Settings</button>
+                </fieldset>
+            </form>
+        </section>
+    </body>
+</html>
