@@ -51,8 +51,11 @@ document.addEventListener('DOMContentLoaded', () => {
                     case "17":
                         protocol = "udp/" + res['queryParams']['dstPort'];
                         break;
+                    case "1":
+                        protocol = "icmp";
+                        break;
                     default:
-                        protocol = "icmp"
+                        protocol = "None";
                 }
 
                 const tabheader = document.createElement('fieldset');

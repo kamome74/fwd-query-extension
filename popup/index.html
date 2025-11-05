@@ -1,6 +1,6 @@
 <html>
     <head>
-        <script src="popup.js"></script>
+        <script type="module" src="popup.js"></script>
         <link rel="stylesheet" href="../assets/layout.css">
     </head>
     <body>
@@ -12,7 +12,9 @@
                 <fieldset>
                     <legend>Network</legend>
                     <select name="network" id="network">
+                    
                     </select>
+                    <button type="button" id="refresh">Refresh</button>
                 </fieldset>
                 <fieldset>
                     <legend>Source</legend>
@@ -25,6 +27,7 @@
                 <fieldset>
                     <legend>Protocol/Port (Optional)</legend>
                     <select name="protocol" id="protocol">
+                            <option value="0">None</option>
                             <option value="6">TCP</option>
                             <option value="17">UDP</option>
                             <option value="1">ICMP</option>
